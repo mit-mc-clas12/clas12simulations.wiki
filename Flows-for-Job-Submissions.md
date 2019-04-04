@@ -9,7 +9,7 @@ This is a log / workspace for working through how job submission works. Currentl
 -	write scard file as varchar field to sqlite database
 
 ### Job Submission:
--	when time to submit a job, query avaliable pools to determine where job should be submitted to 
+-	<span style="color:blue">some *This is Blue italic.* text</span>when time to submit a job, query avaliable pools to determine where job should be submitted to 
 -	based off what pool the job will be submitted to, use parse scard varchar field entry into appropriate runscripts
 -	write the runscripts as varchar fields to sqlite database for record-keeping
 -	submit runscripts to run job
