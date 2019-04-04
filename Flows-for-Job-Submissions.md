@@ -1,5 +1,5 @@
 This is a log / workspace for working through how job submission works. Currently on v0.3 (as of 4/3/19)
-
+The comment "[FUNCTION]" implies that there is a function that can be written to carry out the described task, which does not currently exist. This is reflected in github issues. 
 ## v0.3
 ### Initial Running:
 -	parse scard to create instance of scard class [this verifies scard is of right form]
@@ -9,10 +9,10 @@ This is a log / workspace for working through how job submission works. Currentl
 -	write scard file as varchar field to sqlite database
 
 ### Job Submission:
--	<span style="color:blue">some *This is Blue italic.* text</span>when time to submit a job, query avaliable pools to determine where job should be submitted to 
+-	when time to submit a job, query avaliable pools to determine where job should be submitted to [FUNCTION]
 -	based off what pool the job will be submitted to, use parse scard varchar field entry into appropriate runscripts
--	write the runscripts as varchar fields to sqlite database for record-keeping
--	submit runscripts to run job
+*-	write the runscripts as varchar fields to sqlite database for record-keeping
+**-	submit runscripts to run job
 
 ## v0.2
 ### Initial Running:
