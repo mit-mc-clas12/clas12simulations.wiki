@@ -1,6 +1,7 @@
 This is a log / workspace for working through how job submission works. Currently on v0.3 (as of 4/3/19)
 
 ## v0.3
+### Initial Running:
 -	parse scard to create instance of scard class [this verifies scard is of right form]
 -	use created scard object to wget gcard, other supplementary files from online repos
 -	run verification checks of some kind to ensure wget was successful and that supplmentary files are of the right form
@@ -14,10 +15,11 @@ This is a log / workspace for working through how job submission works. Currentl
 -	submit runscripts to run job
 
 ## v0.2
+### Initial Running:
 -	parse scard to create instance of scard class
 -	use created scard object to write values into sqlite database table
 
-###    Job submission:
+###    Job Submission:
 -	when time to submit a job, parse scard table values to write runscripts
 -	submit runscripts to run job
 
