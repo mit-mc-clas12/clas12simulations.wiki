@@ -11,7 +11,8 @@ The comment "[FUNCTION]" implies that there is a function that can be written to
 ### Job Submission:
 *	when time to submit a job, query avaliable pools to determine where job should be submitted to [FUNCTION]
 *	based off what pool the job will be submitted to, use parse scard varchar field entry into appropriate runscripts
-*	divide the total number of events requested in scard into an appropriate number of jobs [FUNCTION][#1](../issues/10)
+*	divide the total number of events requested in scard into an appropriate number of jobs [Task #9](../issues/9)
+
 *       write the runscripts as varchar fields to sqlite database for record-keeping
 *	submit runscripts to run job
 
