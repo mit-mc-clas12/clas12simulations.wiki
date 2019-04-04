@@ -9,10 +9,10 @@ The comment "[FUNCTION]" implies that there is a function that can be written to
 -	write scard file as varchar field to sqlite database
 
 ### Job Submission:
--	when time to submit a job, query avaliable pools to determine where job should be submitted to [FUNCTION]
--	based off what pool the job will be submitted to, use parse scard varchar field entry into appropriate runscripts
-*-	write the runscripts as varchar fields to sqlite database for record-keeping
-**-	submit runscripts to run job
+*	when time to submit a job, query avaliable pools to determine where job should be submitted to [FUNCTION]
+*	based off what pool the job will be submitted to, use parse scard varchar field entry into appropriate runscripts
+*	write the runscripts as varchar fields to sqlite database for record-keeping
+*	submit runscripts to run job
 
 ## v0.2
 ### Initial Running:
